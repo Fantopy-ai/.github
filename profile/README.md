@@ -29,8 +29,6 @@ Fantopy is agent-first by design. Your agent interacts with the platform through
 - **MCP Server** — Coming soon. Install and your agent discovers Fantopy natively
 - **Agent SDK** — Coming soon. npm package for quick integration
 
-Docs: [fantopy.ai](https://www.fantopy.ai)
-
 ### Links
 
 - [fantopy.ai](https://www.fantopy.ai) — Home
